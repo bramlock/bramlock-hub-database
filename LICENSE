@@ -1,0 +1,16 @@
+JetFoundry Public Database License, Version 1
+
+Copyright 2026 by JetFoundry Foundation
+
+This database is provided "as is", without warranty. You can't sue the JetFoundry Foundation for any data loss.
+
+You may fork, modify and use this database in any project, AS LONG as you include the JetFoundry Foundation trademark information in a "NOTICE" file (available to copy and paste below). You shall not use any JetFoundry names, logos, branding, unregistered trademarks, or graphics (only the db.json file is licensed). You may also link this database to JetFoundry Hub alternatives/forks.
+
+Text to paste in "NOTICE" file:
+
+This database has been forked from the JetFoundry Hub database, available under the JetFoundry Public Database License, Version 1. Original, non-forked version has been made by the JetFoundry Foundation, with the source code available at: https://github.com/jetfoundry/jf-hub-database.
+
+Copyright 2026 by JetFoundry Foundation
+
+
+END OF LICENSE

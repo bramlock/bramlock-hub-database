@@ -1,5 +1,5 @@
 <p align="center">
-	<img src=".assets/docs/logo/jf-logo-long-w.png" width="600">
+	<img src="assets/docs/logo/jf-logo-long-w.png" width="600">
 </p>
 <p align="center" style="margin: 0; font-size: 24px;"><b>Database for Bramlock Hub launcher</b></p>
 <div align="center" style="margin: 10;">
